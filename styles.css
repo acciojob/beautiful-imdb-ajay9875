@@ -1,2 +1,15 @@
 
 /* Your CSS Code here. */
+.movieBox {
+	width: 100%;
+	max-width: 530px;
+	background: whitesmoke;
+	padding: 12px 22px;
+	border-radius: 8px;
+}
+
+img.moviePic, p.movieDetail {
+   display: flex;
+   width: 500px; 
+	border-radius: 12px;
+}
