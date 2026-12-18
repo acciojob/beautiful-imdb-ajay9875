@@ -8,8 +8,16 @@
 	border-radius: 8px;
 }
 
-img.moviePic, p.movieDetail {
+img.moviePic {
    display: flex;
    width: 500px; 
-	border-radius: 12px;
+   border-radius: 12px;
+	opacity: 0.9;
+}
+
+p.movieDetail {
+	font-size: 18px;
+	line-height: 150%;
+	font-weight: bold;
+	
 }
