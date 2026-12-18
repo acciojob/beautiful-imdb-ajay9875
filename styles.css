@@ -19,5 +19,7 @@ p.movieDetail {
 	font-size: 18px;
 	line-height: 150%;
 	font-weight: bold;
-	
+	position: relative;
+	top: 12px;
+	text-align: start;
 }
